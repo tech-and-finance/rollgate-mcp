@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tech-and-finance/rollgate-mcp",
+  "title": "Rollgate",
+  "description": "Manage Rollgate feature flags from an MCP client: list, create, toggle and roll out flags.",
+  "repository": {
+    "url": "https://github.com/tech-and-finance/rollgate-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rollgate.io/docs/mcp",
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "rollgate-mcp",
+      "version": "0.2.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ROLLGATE_API_KEY",
+          "description": "Personal MCP token (starts with rgmcp_), created in Rollgate under Settings > MCP Tokens",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "ROLLGATE_ORG_ID",
+          "description": "UUID of the Rollgate organization the tools act on",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "ROLLGATE_PROJECT_ID",
+          "description": "UUID of the Rollgate project the tools act on",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "ROLLGATE_ENV_ID",
+          "description": "UUID of the default environment for toggle and rollout tools; each call can pass another one",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "ROLLGATE_API_URL",
+          "description": "Rollgate API base URL, for self-hosted installs",
+          "isRequired": false,
+          "format": "string",
+          "default": "https://api.rollgate.io"
+        }
+      ]
+    }
+  ]
+}
