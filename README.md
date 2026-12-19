@@ -2,7 +2,7 @@
 
 Manage Rollgate feature flags from Claude Code, Cursor, Codex, Continue, Cline or any [MCP-compatible](https://modelcontextprotocol.io) client.
 
-> Status: **beta (v0.2, Day 3 full)**. 8 MVP tools implemented per ADR scope. Day 4 = npm publish + distribuzione (glama.ai + r/mcp + dev.to).
+> Status: **beta (v0.2)**. 8 tools, published on npm as [`rollgate-mcp`](https://www.npmjs.com/package/rollgate-mcp).
 
 ## Quickstart
 
